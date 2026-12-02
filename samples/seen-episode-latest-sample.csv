@@ -1,0 +1,4 @@
+episode_season_number,episode_number,user_id,episode_id,created_at,updated_at,tv_show_name
+1,1,000000001,6983260,2026-07-11 10:33:28,2026-07-11 10:33:28,"Love, Death & Robots"
+1,1,000000001,7979142,2026-07-11 10:40:13,2026-07-11 10:40:13,Solo Leveling
+0,3,000000001,9613078,2026-07-11 10:42:31,2026-07-11 10:42:31,Wednesday
