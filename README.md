@@ -70,4 +70,4 @@ console.log({
 
 ## License
 
-MIT
+MITNC-1.0
